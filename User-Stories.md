@@ -1,5 +1,3 @@
-# User Stories
-
 ```
 As a user
 So that I'm not lonely
